@@ -1,0 +1,6 @@
+{
+  "name": "Brasils Agência Digital",
+  "description": "Landing page premium e altamente persuasiva para serviços de Google Meu Negócio e SEO Local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
